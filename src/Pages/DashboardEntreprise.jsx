@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import {
-  FiArrowUpRight,
   FiBriefcase,
   FiPlusCircle,
   FiSend,
@@ -89,7 +88,7 @@ export default function DashboardEntreprise() {
               : "Votre profil n’est pas encore créé. Renseignez le nom réel de votre entreprise pour personnaliser votre espace."
             : "Votre fiche entreprise est incomplète. Ajoutez votre secteur et votre présentation pour rassurer les créateurs."}{" "}
           <Link className="ui-link" to="/espace/entreprise/organisation">
-            Compléter mon profil <FiArrowUpRight aria-hidden="true" />
+            Compléter mon profil
           </Link>
         </Alert>
       )}

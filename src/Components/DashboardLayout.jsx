@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import {
-  FiArrowUpRight,
   FiBell,
   FiBriefcase,
   FiChevronRight,
@@ -242,7 +241,6 @@ export default function DashboardLayout({ role }) {
 
           <div className="workspace__topbar-right">
             <Link className="workspace__site-link" to="/">
-              <FiArrowUpRight aria-hidden="true" />
               <span>Voir le site</span>
             </Link>
 

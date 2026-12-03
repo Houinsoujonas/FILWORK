@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import {
-  FiArrowUpRight,
   FiBriefcase,
   FiCheckCircle,
   FiSend,
@@ -91,7 +90,7 @@ export default function DashboardCreateur() {
               : "Votre profil n’est pas encore créé. Complétez-le pour pouvoir candidater et être invité."
             : "Votre profil créateur est incomplet. Ajoutez votre bio et votre niche pour rassurer les entreprises."}{" "}
           <Link className="ui-link" to="/espace/createur/profil">
-            Compléter mon profil <FiArrowUpRight aria-hidden="true" />
+            Compléter mon profil
           </Link>
         </Alert>
       )}

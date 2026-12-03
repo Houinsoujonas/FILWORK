@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { FiArrowUpRight } from "react-icons/fi";
 
 import { Alert, Loading, Page, Panel, Stat } from "../Components/AppUI";
 import { api, errorMessage } from "../lib/api";
@@ -137,7 +136,7 @@ export default function DashboardAdmin() {
                       className="ui-button ui-button--ghost ui-button--small"
                       to={section.to}
                     >
-                      Ouvrir <FiArrowUpRight aria-hidden="true" />
+                      Ouvrir
                     </Link>
                   }
                 >

@@ -249,15 +249,3 @@ footer.footer {
     transition: none !important;
   }
 }
-
-@media (max-width: 650px) {
-  .footer__logo,
-  .footer__column:nth-of-type(2),
-  .footer__column:nth-of-type(3) {
-    display: none;
-  }
-
-  .footer__column:nth-of-type(4) {
-    grid-column: 1 / -1;
-  }
-}

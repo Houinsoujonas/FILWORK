@@ -119,15 +119,15 @@ footer.footer {
 .footer .footer__bottom > p {
   margin: 0;
   color: var(--brand-muted, #62645d);
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.8;
 }
 
 .footer .footer__signature {
   color: var(--brand-accent-ink, #405331);
-  font-size: 9px !important;
+  font-size: 12px !important;
   font-weight: 700;
-  letter-spacing: 2px;
+  letter-spacing: 1.8px;
 }
 
 .footer__socials {
@@ -167,8 +167,8 @@ footer.footer {
 }
 
 .footer a:focus-visible {
-  outline: 2px solid var(--color-focus, #52664d);
-  outline-offset: 5px;
+  outline: 3px solid var(--color-focus, #52664d);
+  outline-offset: 4px;
   border-radius: 3px;
 }
 

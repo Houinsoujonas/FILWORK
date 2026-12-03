@@ -21,7 +21,6 @@ import {
 import { useAuth } from "../context/useAuth";
 import { api } from "../lib/api";
 import { initials } from "../lib/format";
-import "../Pages/WorkspaceTheme.css";
 
 const navigation = {
   creator: {

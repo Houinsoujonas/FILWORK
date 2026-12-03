@@ -3,13 +3,13 @@
 ======================================== */
 
 .navbar {
-  --navbar-gold: var(--primary-color, #d6a354);
-  --navbar-gold-hover: var(--primary-hover, #e4b76f);
-  --navbar-text: var(--text-primary, #f5f3ee);
-  --navbar-muted: var(--text-secondary, #a7a9ac);
-  --navbar-border: var(--border-color, #292b2e);
-  --navbar-background: #08090a;
-  --navbar-panel: #101112;
+  --navbar-gold: var(--brand-accent-ink, #52664d);
+  --navbar-gold-hover: #405331;
+  --navbar-text: var(--brand-ink, #171814);
+  --navbar-muted: var(--brand-muted, #62645d);
+  --navbar-border: var(--brand-border, #e6e4dc);
+  --navbar-background: #ffffff;
+  --navbar-panel: #ffffff;
 
   position: sticky;
   top: 0;
@@ -18,8 +18,8 @@
   width: 100%;
   min-height: 82px;
 
-  background: #08090a;
-  border-bottom: 1px solid #292b2e;
+  background: var(--navbar-background);
+  border-bottom: 1px solid var(--navbar-border);
 }
 
 .navbar *,
@@ -204,19 +204,19 @@
 .navbar__link:hover {
   transform: translateY(-2px);
 
-  color: var(--navbar-gold);
-  background: rgba(214, 163, 84, 0.11);
-  border-color: rgba(214, 163, 84, 0.2);
+  color: var(--navbar-text);
+  background: #f1f0ea;
+  border-color: var(--navbar-border);
 }
 
 .navbar__link--active {
-  color: var(--navbar-gold);
-  background: rgba(214, 163, 84, 0.1);
-  border-color: rgba(214, 163, 84, 0.17);
+  color: var(--navbar-text);
+  background: #eff4e5;
+  border-color: #d9e3c9;
 }
 
 .navbar__link--active:hover {
-  background: rgba(214, 163, 84, 0.16);
+  background: #e7efd9;
 }
 
 
@@ -267,45 +267,45 @@
 /* Connexion */
 
 .navbar__login {
-  background: #17191b;
-  border-color: #383b3f;
+  background: #ffffff;
+  border-color: #c9c7bd;
   color: var(--navbar-text);
 }
 
 .navbar__login:hover {
   transform: translateY(-2px);
 
-  color: var(--navbar-gold);
-  background: rgba(214, 163, 84, 0.15);
-  border-color: rgba(214, 163, 84, 0.55);
+  color: var(--navbar-text);
+  background: #f1f0ea;
+  border-color: #aaa89f;
 }
 
 
 /* Inscription */
 
 .navbar__signup {
-  background: var(--navbar-gold);
-  border-color: var(--navbar-gold);
+  background: var(--navbar-text);
+  border-color: var(--navbar-text);
 
-  color: #15110a;
+  color: #ffffff;
 
-  box-shadow: 0 4px 14px rgba(214, 163, 84, 0.08);
+  box-shadow: 0 4px 14px rgba(23, 24, 20, 0.08);
 }
 
 .navbar__signup:hover {
   transform: translateY(-2px);
 
-  background: var(--navbar-gold-hover);
-  border-color: var(--navbar-gold-hover);
+  background: #30312b;
+  border-color: #30312b;
 
-  color: #15110a;
+  color: #ffffff;
 
-  box-shadow: 0 7px 22px rgba(214, 163, 84, 0.2);
+  box-shadow: 0 7px 22px rgba(23, 24, 20, 0.16);
 }
 
 .navbar__login:focus-visible,
 .navbar__signup:focus-visible {
-  outline: 2px solid var(--navbar-gold);
+  outline: 3px solid #52664d;
   outline-offset: 3px;
 }
 
@@ -329,8 +329,8 @@
 
 .navbar a:focus-visible,
 .navbar button:focus-visible {
-  outline: 2px solid var(--navbar-gold);
-  outline-offset: 4px;
+  outline: 3px solid #52664d;
+  outline-offset: 3px;
 }
 
 
@@ -350,7 +350,7 @@
   border: 1px solid var(--navbar-border);
   border-radius: 11px;
 
-  background: #141517;
+  background: #ffffff;
   color: var(--navbar-text);
 
   font-size: 21px;
@@ -364,9 +364,9 @@
 }
 
 .navbar__menu-toggle:hover {
-  background: rgba(214, 163, 84, 0.1);
-  border-color: rgba(214, 163, 84, 0.35);
-  color: var(--navbar-gold);
+  background: #f1f0ea;
+  border-color: #aaa89f;
+  color: var(--navbar-text);
 }
 
 
@@ -412,7 +412,7 @@
    MENU MOBILE
 ======================================== */
 
-@media (max-width: 960px) {
+@media (max-width: 1080px) {
   .navbar,
   .navbar__container {
     min-height: 74px;
@@ -450,12 +450,12 @@
     padding: 20px;
 
     z-index: 1;
-    background: #101112;
-    border: 1px solid #292b2e;
+    background: #ffffff;
+    border: 1px solid #e7e5dd;
     border-top: 0;
     border-radius: 0 0 14px 14px;
 
-    box-shadow: 0 22px 38px rgba(0, 0, 0, 0.55);
+    box-shadow: 0 22px 38px rgba(20, 21, 18, 0.1);
   }
 
   .navbar__navigation--open {

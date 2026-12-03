@@ -66,7 +66,7 @@ margin-bottom: 26px;
 
 .register-eyebrow {
 color: #d6a354;
-font-size: 10px;
+font-size: 12px;
 font-weight: 700;
 letter-spacing: 1.7px;
 }
@@ -214,7 +214,7 @@ display: flex;
 align-items: flex-start;
 gap: 10px;
 color: #a7a9ac;
-font-size: 11px;
+font-size: 12px;
 line-height: 1.7;
 cursor: pointer;
 }
@@ -291,7 +291,7 @@ justify-content: center;
 gap: 8px;
 margin-top: 24px;
 color: #74777b !important;
-font-size: 11px;
+font-size: 12px;
 transition: color 0.2s ease;
 }
 

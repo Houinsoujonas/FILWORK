@@ -10,7 +10,12 @@ import campImage from "../assets/camp.jpg";
 function FeaturedCampaigns() {
   const shouldReduceMotion = useReducedMotion() ?? false;
   const { data: campaigns, loading, error } = useApiQuery(
-    () => api.get("/campaigns", { page: 1, limit: 2 }).then((response) => response.campaigns || []),
+    () =>
+      api
+        .get("/campaigns", { page: 1, limit: 2 })
+        .then((response) =>
+          (response.campaigns || []).filter((c) => !c.status || c.status === "PUBLISHED"),
+        ),
     [],
     [],
   );

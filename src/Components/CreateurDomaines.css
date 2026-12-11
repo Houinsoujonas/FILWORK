@@ -1,10 +1,10 @@
 .createur-domaines {
-  --creator-bg: #080808;
-  --creator-surface: #111111;
-  --creator-gold: #d6a354;
-  --creator-cream: #f5f3ee;
-  --creator-muted: #a6a19a;
-  --creator-border: rgba(245, 243, 238, 0.12);
+  --creator-bg: #f6f5f0;
+  --creator-surface: #ffffff;
+  --creator-gold: #171814;
+  --creator-cream: #171814;
+  --creator-muted: #62645d;
+  --creator-border: #e7e5dd;
 
   padding: 60px 0;
   background: var(--creator-bg);
@@ -66,8 +66,8 @@
 }
 
 .createur-domaines__item:hover {
-  border-color: rgba(214, 163, 84, 0.5);
-  color: var(--creator-gold);
+  border-color: #171814;
+  color: #171814;
 }
 
 .createur-domaines__icon {
@@ -76,10 +76,10 @@
   height: 42px;
   flex-shrink: 0;
   place-items: center;
-  border: 1px solid rgba(214, 163, 84, 0.3);
+  border: 1px solid #e7e5dd;
   border-radius: 12px;
-  background: rgba(214, 163, 84, 0.06);
-  color: var(--creator-gold);
+  background: #d5f36a;
+  color: #171814;
   font-size: 1.1rem;
 }
 

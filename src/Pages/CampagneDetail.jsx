@@ -26,7 +26,13 @@ export default function CampagneDetail() {
     () =>
       api
         .get(`/campaigns/${campaignId}`, undefined, { auth: false })
-        .then((data) => data.campaign),
+        .then((data) => {
+          const item = data.campaign;
+          if (item?.status && item.status !== "PUBLISHED") {
+            return null;
+          }
+          return item;
+        }),
     [campaignId],
     null,
   );

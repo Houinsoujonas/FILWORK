@@ -1,10 +1,10 @@
 .createur-etapes {
-  --creator-bg: #080808;
-  --creator-surface: #111111;
-  --creator-gold: #d6a354;
-  --creator-cream: #f5f3ee;
-  --creator-muted: #a6a19a;
-  --creator-border: rgba(245, 243, 238, 0.12);
+  --creator-bg: #f6f5f0;
+  --creator-surface: #ffffff;
+  --creator-gold: #171814;
+  --creator-cream: #171814;
+  --creator-muted: #62645d;
+  --creator-border: #e7e5dd;
 
   padding: 60px 0;
   background: var(--creator-bg);
@@ -48,7 +48,7 @@
 
 .createur-etapes__step:hover {
   transform: translateY(-4px);
-  border-color: rgba(214, 163, 84, 0.42);
+  border-color: #171814;
 }
 
 .createur-etapes__number {
@@ -57,9 +57,10 @@
   height: 36px;
   margin-bottom: 20px;
   place-items: center;
-  border: 1px solid rgba(214, 163, 84, 0.4);
+  border: 1px solid #e7e5dd;
   border-radius: 50%;
-  color: var(--creator-gold);
+  background: #d5f36a;
+  color: #171814;
   font-size: 0.85rem;
   font-weight: 600;
 }

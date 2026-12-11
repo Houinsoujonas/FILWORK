@@ -35,7 +35,7 @@ export default function Campagnes() {
           limit: 9,
         })
         .then((response) => ({
-          campaigns: response.campaigns || [],
+          campaigns: (response.campaigns || []).filter((c) => !c.status || c.status === "PUBLISHED"),
           total: response.total ?? response.count ?? 0,
           totalPages: response.totalPages ?? 1,
         })),

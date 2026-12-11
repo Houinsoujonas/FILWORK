@@ -1,0 +1,176 @@
+/* Styles ciblés pour la page publique individuelle d'un créateur.
+   Surcharge les règles sombres héritées de AppData.css et FrontendPages.css
+   sans affecter les autres pages. */
+
+.creator-profile-page {
+  background-color: var(--color-bg, #f6f5f0);
+  color: var(--color-text, #171814);
+}
+
+.creator-profile-page .back-link {
+  color: var(--color-text-secondary, #62645d);
+  font-family: var(--font-body, 'Inter', sans-serif);
+}
+
+.creator-profile-page .back-link:hover {
+  color: var(--color-text, #171814);
+}
+
+.creator-profile-page .public-profile-head {
+  background: var(--color-bg-card, #ffffff);
+  background-color: var(--color-bg-card, #ffffff);
+  border: 1px solid var(--color-border, #e7e5dd);
+  border-radius: var(--radius-lg, 16px);
+  color: var(--color-text, #171814);
+}
+
+.creator-profile-page .public-profile-head .ui-avatar {
+  background-color: var(--color-bg, #f6f5f0);
+  color: var(--color-text, #171814);
+  border: 1px solid var(--color-border, #e7e5dd);
+}
+
+.creator-profile-page .public-profile-head h2 {
+  font-family: var(--font-heading, 'Manrope', sans-serif);
+  color: var(--color-text, #171814);
+}
+
+.creator-profile-page .public-profile-head p {
+  color: var(--color-text-secondary, #62645d);
+}
+
+.creator-profile-page .ui-badge {
+  background-color: var(--color-bg, #f6f5f0);
+  color: var(--color-text, #171814);
+  border: 1px solid var(--color-border, #e7e5dd);
+}
+
+.creator-profile-page .ui-badge--gold {
+  background-color: var(--color-primary, #d5f36a);
+  color: var(--color-text, #171814);
+  border-color: var(--color-text, #171814);
+}
+
+.creator-profile-page .public-panel {
+  background: var(--color-bg-card, #ffffff);
+  background-color: var(--color-bg-card, #ffffff);
+  border: 1px solid var(--color-border, #e7e5dd);
+  border-radius: var(--radius-lg, 16px);
+  color: var(--color-text, #171814);
+}
+
+.creator-profile-page .public-panel h2,
+.creator-profile-page .public-panel h3 {
+  font-family: var(--font-heading, 'Manrope', sans-serif);
+  color: var(--color-text, #171814);
+}
+
+.creator-profile-page .public-panel p,
+.creator-profile-page .public-panel li,
+.creator-profile-page .public-panel .ui-small {
+  font-family: var(--font-body, 'Inter', sans-serif);
+  color: var(--color-text-secondary, #62645d);
+}
+
+.creator-profile-page .public-panel a {
+  color: var(--color-text, #171814);
+}
+
+.creator-profile-page .public-panel .ui-list-item {
+  background-color: var(--color-bg, #f6f5f0);
+  border: 1px solid var(--color-border, #e7e5dd);
+  border-radius: var(--radius-md, 10px);
+}
+
+.creator-profile-page .public-panel .social-row__icon {
+  background-color: var(--color-bg-card, #ffffff);
+  color: var(--color-text, #171814);
+  border: 1px solid var(--color-border, #e7e5dd);
+}
+
+.creator-profile-page .public-panel .ui-list-item__main {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.creator-profile-page .public-panel .ui-list-item__main strong {
+  color: var(--color-text, #171814);
+}
+
+.creator-profile-page .public-panel .ui-list-item__main span,
+.creator-profile-page .public-panel .ui-list-item__main small,
+.creator-profile-page .public-panel .social-row__count {
+  color: var(--color-text-secondary, #62645d);
+}
+
+.creator-profile-page .public-panel .ui-list-item__main small {
+  display: block;
+}
+
+.creator-profile-page .public-panel .ui-button,
+.creator-profile-page .public-panel .ui-button--ghost {
+  background-color: var(--color-bg-card, #ffffff);
+  color: var(--color-text, #171814);
+  border: 1px solid var(--color-border, #e7e5dd);
+}
+
+.creator-profile-page .public-panel .ui-button:hover,
+.creator-profile-page .public-panel .ui-button--ghost:hover {
+  background-color: var(--color-bg-hover, #efeee8);
+  border-color: var(--color-border-hover, #c9c9bf);
+  color: var(--color-text, #171814);
+}
+
+.creator-profile-page .public-form label {
+  color: var(--color-text, #171814);
+}
+
+.creator-profile-page .public-form input,
+.creator-profile-page .public-form select,
+.creator-profile-page .public-form textarea {
+  background-color: var(--color-bg-card, #ffffff);
+  color: var(--color-text, #171814);
+  border: 1px solid var(--color-border, #e7e5dd);
+  border-radius: var(--radius-md, 10px);
+}
+
+.creator-profile-page .public-form input:focus-visible,
+.creator-profile-page .public-form select:focus-visible,
+.creator-profile-page .public-form textarea:focus-visible {
+  outline: 2px solid var(--color-text, #171814);
+  outline-offset: 2px;
+}
+
+.creator-profile-page .public-form button {
+  background-color: var(--color-primary, #d5f36a);
+  color: var(--color-text, #171814);
+  border: 1px solid var(--color-text, #171814);
+  border-radius: var(--radius-md, 10px);
+}
+
+.creator-profile-page .public-form button:hover:not(:disabled) {
+  background-color: var(--color-primary-hover, #c6e65a);
+}
+
+.creator-profile-page .public-empty-hint {
+  color: var(--color-text-secondary, #62645d);
+  border-top: 1px solid var(--color-border, #e7e5dd);
+}
+
+@media (max-width: 760px) {
+  .creator-profile-page .public-profile-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .creator-profile-page .public-panel .ui-list-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .creator-profile-page .public-panel .ui-list-item__side {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

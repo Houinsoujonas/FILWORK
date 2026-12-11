@@ -13,6 +13,7 @@ import { useAuth } from "../context/useAuth";
 import { api, errorMessage } from "../lib/api";
 import { formatMoney, label } from "../lib/format";
 import { useApiQuery } from "../lib/useApiQuery";
+import "./CreateurProfil.css";
 
 export default function CreateurProfil() {
   const { creatorId } = useParams();
@@ -96,7 +97,7 @@ export default function CreateurProfil() {
 
   if (loading) {
     return (
-      <main className="public-page detail-page">
+      <main className="public-page detail-page creator-profile-page">
         <p className="public-search-status" role="status">
           Chargement du profil…
         </p>
@@ -106,7 +107,7 @@ export default function CreateurProfil() {
 
   if (error || !creator) {
     return (
-      <main className="public-page detail-page">
+      <main className="public-page detail-page creator-profile-page">
         <Link to="/annuaire-createurs" className="back-link">
           <FiArrowLeft aria-hidden="true" /> Annuaire des créateurs
         </Link>
@@ -128,7 +129,7 @@ export default function CreateurProfil() {
 
 
   return (
-    <main className="public-page detail-page">
+    <main className="public-page detail-page creator-profile-page">
       <Link to="/annuaire-createurs" className="back-link">
         <FiArrowLeft aria-hidden="true" /> Annuaire des créateurs
       </Link>

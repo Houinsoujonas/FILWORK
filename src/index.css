@@ -100,7 +100,7 @@
 --navbar-height: 80px;
 }
 
-/* Des contours discrets aident Ã  distinguer les sections du fond sombre. */
+/* Séparation discrète entre les sections */
 .hero,
 .how-it-works,
 .featured-campaigns,
@@ -109,7 +109,7 @@
 .business-section,
 .faq-section,
 .cta-section {
-  border-top: 1px solid rgba(255, 255, 255, 0.075);
+  border-top: 1px solid #e7e5dd;
 }
 
 /* RÃ©initialisation gÃ©nÃ©rale */

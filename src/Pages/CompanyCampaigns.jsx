@@ -186,7 +186,7 @@ export default function CompanyCampaigns() {
                   </button>
                 )}
 
-                {["PUBLISHED", "PAUSED"].includes(campaign.status) && (
+                {campaign.status === "PAUSED" && (
                   <button
                     type="button"
                     className="ui-button ui-button--small"

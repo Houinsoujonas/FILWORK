@@ -1,8 +1,8 @@
 .createur-cta {
-  --creator-bg: #080808;
-  --creator-surface: #111111;
-  --creator-cream: #f5f3ee;
-  --creator-muted: #a6a19a;
+  --creator-bg: #f6f5f0;
+  --creator-surface: #ffffff;
+  --creator-cream: #171814;
+  --creator-muted: #62645d;
 
   padding: 60px 0 110px;
   background: var(--creator-bg);
@@ -20,7 +20,7 @@
   align-items: center;
   gap: 16px;
   padding: 60px 30px;
-  border: 1px solid rgba(214, 163, 84, 0.3);
+  border: 1px solid #e7e5dd;
   border-radius: 22px;
   background: var(--creator-surface);
   text-align: center;

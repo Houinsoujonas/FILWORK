@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { FiArrowUpRight, FiInstagram, FiMapPin } from "react-icons/fi";
+import { FiInstagram, FiMapPin } from "react-icons/fi";
 
 import { formatMoney, label } from "../lib/format";
 
@@ -19,7 +19,6 @@ export default function CreatorCard({ creator, to }) {
           )}
           {creator.niche || "Créateur"}
         </span>
-        <FiArrowUpRight aria-hidden="true" />
       </div>
 
       <h3>{creator.displayName}</h3>

@@ -7,6 +7,7 @@ import EmptyState from "../Components/EmptyState";
 import { useAuth } from "../context/useAuth";
 import { api } from "../lib/api";
 import { useApiQuery } from "../lib/useApiQuery";
+import "./AnnuaireCreateurs.css";
 
 const EMPTY_CREATORS = { creators: [], total: 0, totalPages: 1 };
 
@@ -63,7 +64,7 @@ export default function AnnuaireCreateurs() {
   };
 
   return (
-    <main className="public-page listing-page">
+    <main className="public-page listing-page annuaire-page">
       <header className="listing-heading">
         <span className="section-label">TALENTS</span>
         <h1>Annuaire des créateurs</h1>
